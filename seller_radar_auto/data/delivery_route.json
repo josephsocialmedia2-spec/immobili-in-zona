@@ -1,0 +1,389 @@
+{
+  "schema": 1,
+  "center": "Avigliana",
+  "radius_km": 20,
+  "distance_method": "Distanza in linea d'aria fra centri comunali; non distanza del singolo immobile.",
+  "generated_at": "2026-12-02",
+  "last_attempt": "2026-12-02",
+  "status": "rilevazione iniziale da indice pubblico; disponibilità da ricontrollare",
+  "territory": [
+    {
+      "town": "Avigliana",
+      "distance_km": 0,
+      "ring": "0–5 km"
+    },
+    {
+      "town": "Buttigliera Alta",
+      "distance_km": 3.01,
+      "ring": "0–5 km"
+    },
+    {
+      "town": "Sant'Ambrogio di Torino",
+      "distance_km": 3.71,
+      "ring": "0–5 km"
+    },
+    {
+      "town": "Reano",
+      "distance_km": 3.83,
+      "ring": "0–5 km"
+    },
+    {
+      "town": "Villar Dora",
+      "distance_km": 4.24,
+      "ring": "0–5 km"
+    },
+    {
+      "town": "Almese",
+      "distance_km": 4.34,
+      "ring": "0–5 km"
+    },
+    {
+      "town": "Valgioie",
+      "distance_km": 4.52,
+      "ring": "0–5 km"
+    },
+    {
+      "town": "Trana",
+      "distance_km": 4.7,
+      "ring": "0–5 km"
+    },
+    {
+      "town": "Giaveno",
+      "distance_km": 5.41,
+      "ring": "5–10 km"
+    },
+    {
+      "town": "Rosta",
+      "distance_km": 5.46,
+      "ring": "5–10 km"
+    },
+    {
+      "town": "Chiusa di San Michele",
+      "distance_km": 6.31,
+      "ring": "5–10 km"
+    },
+    {
+      "town": "Villarbasse",
+      "distance_km": 6.6,
+      "ring": "5–10 km"
+    },
+    {
+      "town": "Rubiana",
+      "distance_km": 6.76,
+      "ring": "5–10 km"
+    },
+    {
+      "town": "Sangano",
+      "distance_km": 6.85,
+      "ring": "5–10 km"
+    },
+    {
+      "town": "Caprie",
+      "distance_km": 6.92,
+      "ring": "5–10 km"
+    },
+    {
+      "town": "Caselette",
+      "distance_km": 7.12,
+      "ring": "5–10 km"
+    },
+    {
+      "town": "Condove",
+      "distance_km": 8.25,
+      "ring": "5–10 km"
+    },
+    {
+      "town": "Coazze",
+      "distance_km": 8.4,
+      "ring": "5–10 km"
+    },
+    {
+      "town": "Bruino",
+      "distance_km": 8.44,
+      "ring": "5–10 km"
+    },
+    {
+      "town": "Vaie",
+      "distance_km": 8.47,
+      "ring": "5–10 km"
+    },
+    {
+      "town": "Val della Torre",
+      "distance_km": 9.33,
+      "ring": "5–10 km"
+    },
+    {
+      "town": "Rivoli",
+      "distance_km": 9.41,
+      "ring": "5–10 km"
+    },
+    {
+      "town": "Alpignano",
+      "distance_km": 10.17,
+      "ring": "10–15 km"
+    },
+    {
+      "town": "Sant'Antonino di Susa",
+      "distance_km": 10.32,
+      "ring": "10–15 km"
+    },
+    {
+      "town": "Rivalta di Torino",
+      "distance_km": 10.62,
+      "ring": "10–15 km"
+    },
+    {
+      "town": "Piossasco",
+      "distance_km": 10.93,
+      "ring": "10–15 km"
+    },
+    {
+      "town": "Cumiana",
+      "distance_km": 11.05,
+      "ring": "10–15 km"
+    },
+    {
+      "town": "Pianezza",
+      "distance_km": 11.8,
+      "ring": "10–15 km"
+    },
+    {
+      "town": "Givoletto",
+      "distance_km": 12.13,
+      "ring": "10–15 km"
+    },
+    {
+      "town": "San Gillio",
+      "distance_km": 12.97,
+      "ring": "10–15 km"
+    },
+    {
+      "town": "Borgone Susa",
+      "distance_km": 13.34,
+      "ring": "10–15 km"
+    },
+    {
+      "town": "Orbassano",
+      "distance_km": 13.42,
+      "ring": "10–15 km"
+    },
+    {
+      "town": "Collegno",
+      "distance_km": 13.67,
+      "ring": "10–15 km"
+    },
+    {
+      "town": "Grugliasco",
+      "distance_km": 14.12,
+      "ring": "10–15 km"
+    },
+    {
+      "town": "Villar Focchiardo",
+      "distance_km": 14.13,
+      "ring": "10–15 km"
+    },
+    {
+      "town": "La Cassa",
+      "distance_km": 14.66,
+      "ring": "10–15 km"
+    },
+    {
+      "town": "Druento",
+      "distance_km": 15.32,
+      "ring": "15–20 km"
+    },
+    {
+      "town": "Beinasco",
+      "distance_km": 15.52,
+      "ring": "15–20 km"
+    },
+    {
+      "town": "San Didero",
+      "distance_km": 15.89,
+      "ring": "15–20 km"
+    },
+    {
+      "town": "Varisella",
+      "distance_km": 16.34,
+      "ring": "15–20 km"
+    },
+    {
+      "town": "Bruzolo",
+      "distance_km": 17.44,
+      "ring": "15–20 km"
+    },
+    {
+      "town": "Vallo Torinese",
+      "distance_km": 18.01,
+      "ring": "15–20 km"
+    },
+    {
+      "town": "Viù",
+      "distance_km": 18.01,
+      "ring": "15–20 km"
+    },
+    {
+      "town": "San Giorio di Susa",
+      "distance_km": 18.17,
+      "ring": "15–20 km"
+    },
+    {
+      "town": "Fiano",
+      "distance_km": 18.22,
+      "ring": "15–20 km"
+    },
+    {
+      "town": "Venaria Reale",
+      "distance_km": 19.01,
+      "ring": "15–20 km"
+    },
+    {
+      "town": "Robassomero",
+      "distance_km": 19.06,
+      "ring": "15–20 km"
+    },
+    {
+      "town": "Chianocco",
+      "distance_km": 19.7,
+      "ring": "15–20 km"
+    }
+  ],
+  "checks": [],
+  "rows": [
+    {
+      "town": "Avigliana",
+      "street": "Via A. Bonaudo 9",
+      "distance_km": 0,
+      "ring": "0–5 km",
+      "sources": [
+        {
+          "url": "https://www.immobiliare.it/annunci/134727181/",
+          "source": "www.immobiliare.it",
+          "observed": "2026-12-02",
+          "status": "Rilevazione iniziale, verificare disponibilità",
+          "evidence": "Titolo indicizzato; disponibilità non confermata"
+        }
+      ]
+    },
+    {
+      "town": "Avigliana",
+      "street": "Via Aldo Moro 14",
+      "distance_km": 0,
+      "ring": "0–5 km",
+      "sources": [
+        {
+          "url": "https://www.immobiliare.it/annunci/126423911/",
+          "source": "www.immobiliare.it",
+          "observed": "2026-12-02",
+          "status": "Rilevazione iniziale, verificare disponibilità",
+          "evidence": "Titolo e indirizzo pubblicati; copia pagina non in tempo reale"
+        }
+      ]
+    },
+    {
+      "town": "Avigliana",
+      "street": "Via dei Testa 21",
+      "distance_km": 0,
+      "ring": "0–5 km",
+      "sources": [
+        {
+          "url": "https://www.immobiliare.it/annunci/134432613/",
+          "source": "www.immobiliare.it",
+          "observed": "2026-12-02",
+          "status": "Rilevazione iniziale, verificare disponibilità",
+          "evidence": "Titolo indicizzato; disponibilità non confermata"
+        }
+      ]
+    },
+    {
+      "town": "Avigliana",
+      "street": "Via Don Balbiano 11",
+      "distance_km": 0,
+      "ring": "0–5 km",
+      "sources": [
+        {
+          "url": "https://www.immobiliare.it/annunci/124762035/",
+          "source": "www.immobiliare.it",
+          "observed": "2026-12-02",
+          "status": "Rilevazione iniziale, verificare disponibilità",
+          "evidence": "Titolo e indirizzo pubblicati; copia pagina non in tempo reale"
+        }
+      ]
+    },
+    {
+      "town": "Avigliana",
+      "street": "Via Generale C. Alberto dalla Chiesa",
+      "distance_km": 0,
+      "ring": "0–5 km",
+      "sources": [
+        {
+          "url": "https://avigliana1.tecnocasa.it/avigliana/appartamenti-in-vendita-61215019",
+          "source": "avigliana1.tecnocasa.it",
+          "observed": "2026-12-02",
+          "status": "Rilevazione iniziale, verificare disponibilità",
+          "evidence": "Via riportata nella pagina pubblica di vendita; civico non dichiarato"
+        }
+      ]
+    },
+    {
+      "town": "Avigliana",
+      "street": "Via Giovanni e Francesca Falcone 35",
+      "distance_km": 0,
+      "ring": "0–5 km",
+      "sources": [
+        {
+          "url": "https://www.immobiliare.it/annunci/123640037/",
+          "source": "www.immobiliare.it",
+          "observed": "2026-12-02",
+          "status": "Rilevazione iniziale, verificare disponibilità",
+          "evidence": "Titolo e indirizzo pubblicati; copia pagina non in tempo reale"
+        }
+      ]
+    },
+    {
+      "town": "Avigliana",
+      "street": "Via Monte Pirchiriano",
+      "distance_km": 0,
+      "ring": "0–5 km",
+      "sources": [
+        {
+          "url": "https://avigliana1.tecnocasa.it/avigliana/ville-in-vendita-61248062",
+          "source": "avigliana1.tecnocasa.it",
+          "observed": "2026-12-02",
+          "status": "Rilevazione iniziale, verificare disponibilità",
+          "evidence": "Via riportata nella pagina pubblica di vendita; civico non dichiarato"
+        }
+      ]
+    },
+    {
+      "town": "Avigliana",
+      "street": "Via Paolo Borsellino 32",
+      "distance_km": 0,
+      "ring": "0–5 km",
+      "sources": [
+        {
+          "url": "https://avigliana1.tecnorete.it/avigliana/appartamenti-in-vendita-61212204",
+          "source": "avigliana1.tecnorete.it",
+          "observed": "2026-12-02",
+          "status": "Rilevazione iniziale, verificare disponibilità",
+          "evidence": "Via e civico riportati nella pagina pubblica di vendita"
+        }
+      ]
+    },
+    {
+      "town": "Avigliana",
+      "street": "Via Umberto I 2",
+      "distance_km": 0,
+      "ring": "0–5 km",
+      "sources": [
+        {
+          "url": "https://www.casa.it/immobili/55342763/",
+          "source": "www.casa.it",
+          "observed": "2026-12-02",
+          "status": "Rilevazione iniziale, verificare disponibilità",
+          "evidence": "Titolo indicizzato; disponibilità non confermata"
+        }
+      ]
+    }
+  ]
+}
