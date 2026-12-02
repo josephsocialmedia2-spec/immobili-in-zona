@@ -3,13 +3,13 @@
   "center": "Avigliana",
   "radius_km": 20,
   "distance_method": "Distanza in linea d'aria fra centri comunali; non distanza del singolo immobile.",
-  "generated_at": null,
-  "last_attempt": null,
-  "status": "Prima rilevazione automatica da eseguire",
+  "generated_at": "2026-12-02T10:29:57.753893+01:00",
+  "last_attempt": "2026-12-02T10:29:57.753893+01:00",
+  "status": "aggiornamento parziale",
   "territory": [
     {
       "town": "Avigliana",
-      "distance_km": 0,
+      "distance_km": 0.0,
       "ring": "0–5 km"
     },
     {
@@ -248,6 +248,2310 @@
       "ring": "15–20 km"
     }
   ],
-  "checks": [],
-  "rows": []
+  "checks": [
+    {
+      "source": "avigliana1.tecnocasa.it",
+      "status": "ok"
+    },
+    {
+      "source": "avigliana1.tecnorete.it",
+      "status": "ok"
+    },
+    {
+      "source": "almese1.tecnocasa.it",
+      "status": "ok"
+    },
+    {
+      "source": "almese1.tecnorete.it",
+      "status": "ok"
+    },
+    {
+      "source": "rosta1.tecnocasa.it",
+      "status": "ok"
+    },
+    {
+      "source": "giaveno1.tecnocasa.it",
+      "status": "ok"
+    },
+    {
+      "source": "giaveno1.tecnorete.it",
+      "status": "ok"
+    },
+    {
+      "source": "rivoli1.tecnocasa.it",
+      "status": "ok"
+    },
+    {
+      "source": "rivoli2.tecnocasa.it",
+      "status": "ok"
+    },
+    {
+      "source": "rivoli3.tecnorete.it",
+      "status": "ok"
+    },
+    {
+      "source": "alpignano1.tecnocasa.it",
+      "status": "ok"
+    },
+    {
+      "source": "pianezza1.tecnocasa.it",
+      "status": "ok"
+    },
+    {
+      "source": "collegno1.tecnocasa.it",
+      "status": "ok"
+    },
+    {
+      "source": "collegno2.tecnocasa.it",
+      "status": "ok"
+    },
+    {
+      "source": "collegno3.tecnocasa.it",
+      "status": "ok"
+    },
+    {
+      "town": "Avigliana",
+      "status": "fonte non accessibile: HTTP Error 403: Forbidden"
+    }
+  ],
+  "rows": [
+    {
+      "town": "Avigliana",
+      "street": "Corso Dora",
+      "distance_km": 0.0,
+      "ring": "0–5 km",
+      "sources": [
+        {
+          "url": "https://avigliana1.tecnocasa.it/avigliana/ville-in-vendita-61254546",
+          "source": "avigliana1.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Avigliana",
+      "street": "Corso laghi",
+      "distance_km": 0.0,
+      "ring": "0–5 km",
+      "sources": [
+        {
+          "url": "https://avigliana1.tecnocasa.it/avigliana/appartamenti-in-vendita-61199766",
+          "source": "avigliana1.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        },
+        {
+          "url": "https://avigliana1.tecnorete.it/avigliana/appartamenti-in-vendita-61198569",
+          "source": "avigliana1.tecnorete.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        },
+        {
+          "url": "https://avigliana1.tecnorete.it/avigliana/appartamenti-in-vendita-61264732",
+          "source": "avigliana1.tecnorete.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        },
+        {
+          "url": "https://avigliana1.tecnorete.it/avigliana/appartamenti-in-vendita-61306445",
+          "source": "avigliana1.tecnorete.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        },
+        {
+          "url": "https://avigliana1.tecnorete.it/avigliana/appartamenti-in-vendita-61302005",
+          "source": "avigliana1.tecnorete.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        },
+        {
+          "url": "https://avigliana1.tecnorete.it/avigliana/appartamenti-in-vendita-61240653",
+          "source": "avigliana1.tecnorete.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Avigliana",
+      "street": "Largo Beato Umberto",
+      "distance_km": 0.0,
+      "ring": "0–5 km",
+      "sources": [
+        {
+          "url": "https://avigliana1.tecnorete.it/avigliana/appartamenti-in-vendita-61307428",
+          "source": "avigliana1.tecnorete.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Avigliana",
+      "street": "Via A. Bonaudo",
+      "distance_km": 0.0,
+      "ring": "0–5 km",
+      "sources": [
+        {
+          "url": "https://avigliana1.tecnocasa.it/avigliana/ville-in-vendita-61299268",
+          "source": "avigliana1.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Avigliana",
+      "street": "Via Don Balbiano",
+      "distance_km": 0.0,
+      "ring": "0–5 km",
+      "sources": [
+        {
+          "url": "https://avigliana1.tecnorete.it/avigliana/appartamenti-in-vendita-61143503",
+          "source": "avigliana1.tecnorete.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Avigliana",
+      "street": "Via Galiniè",
+      "distance_km": 0.0,
+      "ring": "0–5 km",
+      "sources": [
+        {
+          "url": "https://avigliana1.tecnorete.it/avigliana/appartamenti-in-vendita-61220926",
+          "source": "avigliana1.tecnorete.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Avigliana",
+      "street": "Via Madonna del Ponte",
+      "distance_km": 0.0,
+      "ring": "0–5 km",
+      "sources": [
+        {
+          "url": "https://avigliana1.tecnocasa.it/avigliana/appartamenti-in-vendita-61170264",
+          "source": "avigliana1.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Avigliana",
+      "street": "Via Moncenisio",
+      "distance_km": 0.0,
+      "ring": "0–5 km",
+      "sources": [
+        {
+          "url": "https://avigliana1.tecnocasa.it/avigliana/appartamenti-in-vendita-61284558",
+          "source": "avigliana1.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        },
+        {
+          "url": "https://avigliana1.tecnorete.it/avigliana/appartamenti-in-vendita-61301571",
+          "source": "avigliana1.tecnorete.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Avigliana",
+      "street": "Via Monte Pirchiriano",
+      "distance_km": 0.0,
+      "ring": "0–5 km",
+      "sources": [
+        {
+          "url": "https://avigliana1.tecnocasa.it/avigliana/ville-in-vendita-61248062",
+          "source": "avigliana1.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Avigliana",
+      "street": "Via Paolo Borsellino",
+      "distance_km": 0.0,
+      "ring": "0–5 km",
+      "sources": [
+        {
+          "url": "https://avigliana1.tecnorete.it/avigliana/terreno-in-vendita-61057345",
+          "source": "avigliana1.tecnorete.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Avigliana",
+      "street": "Via Partigiani d'Italia",
+      "distance_km": 0.0,
+      "ring": "0–5 km",
+      "sources": [
+        {
+          "url": "https://avigliana1.tecnorete.it/avigliana/appartamenti-in-vendita-61139315",
+          "source": "avigliana1.tecnorete.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Avigliana",
+      "street": "Via Umberto I",
+      "distance_km": 0.0,
+      "ring": "0–5 km",
+      "sources": [
+        {
+          "url": "https://avigliana1.tecnorete.it/avigliana/rustici-cascine-case-in-vendita-61307274",
+          "source": "avigliana1.tecnorete.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Avigliana",
+      "street": "Viale dei Tigli",
+      "distance_km": 0.0,
+      "ring": "0–5 km",
+      "sources": [
+        {
+          "url": "https://avigliana1.tecnocasa.it/avigliana/ville-in-vendita-61305917",
+          "source": "avigliana1.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        },
+        {
+          "url": "https://avigliana1.tecnocasa.it/avigliana/appartamenti-in-vendita-61305914",
+          "source": "avigliana1.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        },
+        {
+          "url": "https://avigliana1.tecnocasa.it/avigliana/appartamenti-in-vendita-61305971",
+          "source": "avigliana1.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        },
+        {
+          "url": "https://avigliana1.tecnocasa.it/avigliana/ville-in-vendita-61306000",
+          "source": "avigliana1.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        },
+        {
+          "url": "https://avigliana1.tecnocasa.it/avigliana/appartamenti-in-vendita-61305939",
+          "source": "avigliana1.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Avigliana",
+      "street": "Viale delle Betulle",
+      "distance_km": 0.0,
+      "ring": "0–5 km",
+      "sources": [
+        {
+          "url": "https://avigliana1.tecnocasa.it/avigliana/ville-in-vendita-61292788",
+          "source": "avigliana1.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Buttigliera Alta",
+      "street": "Corso Laghi",
+      "distance_km": 3.01,
+      "ring": "0–5 km",
+      "sources": [
+        {
+          "url": "https://rosta1.tecnocasa.it/buttigliera-alta/appartamenti-in-vendita-61043417",
+          "source": "rosta1.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Buttigliera Alta",
+      "street": "Strada Antica di Francia",
+      "distance_km": 3.01,
+      "ring": "0–5 km",
+      "sources": [
+        {
+          "url": "https://rosta1.tecnocasa.it/buttigliera-alta/box-posti-auto-in-vendita-60929296",
+          "source": "rosta1.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Buttigliera Alta",
+      "street": "Strada degli Abay",
+      "distance_km": 3.01,
+      "ring": "0–5 km",
+      "sources": [
+        {
+          "url": "https://rosta1.tecnocasa.it/buttigliera-alta/appartamenti-in-vendita-61306211",
+          "source": "rosta1.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        },
+        {
+          "url": "https://rosta1.tecnocasa.it/buttigliera-alta/appartamenti-in-vendita-61241462",
+          "source": "rosta1.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Buttigliera Alta",
+      "street": "Via Conti Caron",
+      "distance_km": 3.01,
+      "ring": "0–5 km",
+      "sources": [
+        {
+          "url": "https://rosta1.tecnocasa.it/buttigliera-alta/ville-in-vendita-61178861",
+          "source": "rosta1.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Buttigliera Alta",
+      "street": "Vicolo Magenta",
+      "distance_km": 3.01,
+      "ring": "0–5 km",
+      "sources": [
+        {
+          "url": "https://rosta1.tecnocasa.it/buttigliera-alta/rustici-cascine-case-in-vendita-61134309",
+          "source": "rosta1.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Sant'Ambrogio di Torino",
+      "street": "Corso moncenisio",
+      "distance_km": 3.71,
+      "ring": "0–5 km",
+      "sources": [
+        {
+          "url": "https://almese1.tecnorete.it/sant-ambrogio-di-torino/appartamenti-in-vendita-61286342",
+          "source": "almese1.tecnorete.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Sant'Ambrogio di Torino",
+      "street": "Via Bertassi",
+      "distance_km": 3.71,
+      "ring": "0–5 km",
+      "sources": [
+        {
+          "url": "https://almese1.tecnocasa.it/sant-ambrogio-di-torino/rustici-cascine-case-in-vendita-61305435",
+          "source": "almese1.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Reano",
+      "street": "Piazza XX settembre",
+      "distance_km": 3.83,
+      "ring": "0–5 km",
+      "sources": [
+        {
+          "url": "https://rosta1.tecnocasa.it/reano/rustici-cascine-case-in-vendita-61162888",
+          "source": "rosta1.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Reano",
+      "street": "Via combasse",
+      "distance_km": 3.83,
+      "ring": "0–5 km",
+      "sources": [
+        {
+          "url": "https://rosta1.tecnocasa.it/reano/terreno-in-vendita-60706476",
+          "source": "rosta1.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Villar Dora",
+      "street": "Borgata Colombo",
+      "distance_km": 4.24,
+      "ring": "0–5 km",
+      "sources": [
+        {
+          "url": "https://almese1.tecnorete.it/villar-dora/rustici-cascine-case-in-vendita-61273846",
+          "source": "almese1.tecnorete.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Villar Dora",
+      "street": "Piazza Donatori di Sangue",
+      "distance_km": 4.24,
+      "ring": "0–5 km",
+      "sources": [
+        {
+          "url": "https://almese1.tecnocasa.it/villar-dora/appartamenti-in-vendita-61235600",
+          "source": "almese1.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Villar Dora",
+      "street": "Vicolo marchetti",
+      "distance_km": 4.24,
+      "ring": "0–5 km",
+      "sources": [
+        {
+          "url": "https://almese1.tecnorete.it/villar-dora/rustici-cascine-case-in-vendita-61299831",
+          "source": "almese1.tecnorete.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        },
+        {
+          "url": "https://almese1.tecnorete.it/villar-dora/rustici-cascine-case-in-vendita-61162298",
+          "source": "almese1.tecnorete.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Almese",
+      "street": "Borgata Grange",
+      "distance_km": 4.34,
+      "ring": "0–5 km",
+      "sources": [
+        {
+          "url": "https://almese1.tecnorete.it/almese/rustici-cascine-case-in-vendita-61190759",
+          "source": "almese1.tecnorete.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Almese",
+      "street": "Via Avigliana",
+      "distance_km": 4.34,
+      "ring": "0–5 km",
+      "sources": [
+        {
+          "url": "https://almese1.tecnocasa.it/almese/ville-in-vendita-61187252",
+          "source": "almese1.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Almese",
+      "street": "Via braida",
+      "distance_km": 4.34,
+      "ring": "0–5 km",
+      "sources": [
+        {
+          "url": "https://almese1.tecnocasa.it/almese/rustici-cascine-case-in-vendita-61264211",
+          "source": "almese1.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Almese",
+      "street": "Via Medico Ball",
+      "distance_km": 4.34,
+      "ring": "0–5 km",
+      "sources": [
+        {
+          "url": "https://almese1.tecnocasa.it/almese/rustici-cascine-case-in-vendita-61299127",
+          "source": "almese1.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Almese",
+      "street": "Via Mollar",
+      "distance_km": 4.34,
+      "ring": "0–5 km",
+      "sources": [
+        {
+          "url": "https://almese1.tecnorete.it/almese/rustici-cascine-case-in-vendita-61177556",
+          "source": "almese1.tecnorete.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Almese",
+      "street": "Via Rivette",
+      "distance_km": 4.34,
+      "ring": "0–5 km",
+      "sources": [
+        {
+          "url": "https://almese1.tecnocasa.it/almese/appartamenti-in-vendita-61214000",
+          "source": "almese1.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        },
+        {
+          "url": "https://almese1.tecnocasa.it/almese/appartamenti-in-vendita-61272566",
+          "source": "almese1.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Almese",
+      "street": "Via Sonetto",
+      "distance_km": 4.34,
+      "ring": "0–5 km",
+      "sources": [
+        {
+          "url": "https://almese1.tecnorete.it/almese/rustici-cascine-case-in-vendita-61280796",
+          "source": "almese1.tecnorete.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        },
+        {
+          "url": "https://almese1.tecnorete.it/almese/appartamenti-in-vendita-60936078",
+          "source": "almese1.tecnorete.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Valgioie",
+      "street": "Borgata tortorello",
+      "distance_km": 4.52,
+      "ring": "0–5 km",
+      "sources": [
+        {
+          "url": "https://giaveno1.tecnorete.it/valgioie/ville-in-vendita-60941479",
+          "source": "giaveno1.tecnorete.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Giaveno",
+      "street": "Borgata benna",
+      "distance_km": 5.41,
+      "ring": "5–10 km",
+      "sources": [
+        {
+          "url": "https://giaveno1.tecnocasa.it/giaveno/rustici-cascine-case-in-vendita-61154353",
+          "source": "giaveno1.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        },
+        {
+          "url": "https://giaveno1.tecnocasa.it/giaveno/rustici-cascine-case-in-vendita-61253507",
+          "source": "giaveno1.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Giaveno",
+      "street": "Borgata giuè",
+      "distance_km": 5.41,
+      "ring": "5–10 km",
+      "sources": [
+        {
+          "url": "https://giaveno1.tecnorete.it/giaveno/rustici-cascine-case-in-vendita-61035414",
+          "source": "giaveno1.tecnorete.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Giaveno",
+      "street": "borgata ughettera",
+      "distance_km": 5.41,
+      "ring": "5–10 km",
+      "sources": [
+        {
+          "url": "https://giaveno1.tecnocasa.it/giaveno/rustici-cascine-case-in-vendita-60478974",
+          "source": "giaveno1.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        },
+        {
+          "url": "https://giaveno1.tecnocasa.it/giaveno/rustici-cascine-case-in-vendita-61077665",
+          "source": "giaveno1.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Giaveno",
+      "street": "Piazza Colombatti",
+      "distance_km": 5.41,
+      "ring": "5–10 km",
+      "sources": [
+        {
+          "url": "https://giaveno1.tecnorete.it/giaveno/appartamenti-in-vendita-60991749",
+          "source": "giaveno1.tecnorete.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Giaveno",
+      "street": "Via canonico pio rolla",
+      "distance_km": 5.41,
+      "ring": "5–10 km",
+      "sources": [
+        {
+          "url": "https://giaveno1.tecnorete.it/giaveno/appartamenti-in-vendita-61220250",
+          "source": "giaveno1.tecnorete.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        },
+        {
+          "url": "https://giaveno1.tecnorete.it/giaveno/appartamenti-in-vendita-61220798",
+          "source": "giaveno1.tecnorete.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Giaveno",
+      "street": "Via coazze",
+      "distance_km": 5.41,
+      "ring": "5–10 km",
+      "sources": [
+        {
+          "url": "https://giaveno1.tecnocasa.it/giaveno/appartamenti-in-vendita-61165950",
+          "source": "giaveno1.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        },
+        {
+          "url": "https://giaveno1.tecnorete.it/giaveno/appartamenti-in-vendita-61213392",
+          "source": "giaveno1.tecnorete.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Giaveno",
+      "street": "Via moncenisio",
+      "distance_km": 5.41,
+      "ring": "5–10 km",
+      "sources": [
+        {
+          "url": "https://giaveno1.tecnorete.it/giaveno/terreno-in-vendita-61251609",
+          "source": "giaveno1.tecnorete.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Giaveno",
+      "street": "Via monsignor bovero",
+      "distance_km": 5.41,
+      "ring": "5–10 km",
+      "sources": [
+        {
+          "url": "https://giaveno1.tecnocasa.it/giaveno/rustici-cascine-case-in-vendita-61299625",
+          "source": "giaveno1.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Giaveno",
+      "street": "Via petrarca",
+      "distance_km": 5.41,
+      "ring": "5–10 km",
+      "sources": [
+        {
+          "url": "https://giaveno1.tecnocasa.it/giaveno/ville-in-vendita-61054919",
+          "source": "giaveno1.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Giaveno",
+      "street": "Via placido bacco",
+      "distance_km": 5.41,
+      "ring": "5–10 km",
+      "sources": [
+        {
+          "url": "https://giaveno1.tecnocasa.it/giaveno/appartamenti-in-vendita-61294884",
+          "source": "giaveno1.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Giaveno",
+      "street": "Via Romarolo",
+      "distance_km": 5.41,
+      "ring": "5–10 km",
+      "sources": [
+        {
+          "url": "https://giaveno1.tecnorete.it/giaveno/appartamenti-in-vendita-61120056",
+          "source": "giaveno1.tecnorete.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Giaveno",
+      "street": "Via ruata ollasio",
+      "distance_km": 5.41,
+      "ring": "5–10 km",
+      "sources": [
+        {
+          "url": "https://giaveno1.tecnocasa.it/giaveno/rustici-cascine-case-in-vendita-61274146",
+          "source": "giaveno1.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Giaveno",
+      "street": "Via san francesco d'assisi",
+      "distance_km": 5.41,
+      "ring": "5–10 km",
+      "sources": [
+        {
+          "url": "https://giaveno1.tecnocasa.it/giaveno/rustici-cascine-case-in-vendita-61306227",
+          "source": "giaveno1.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Giaveno",
+      "street": "Via san sebastiano",
+      "distance_km": 5.41,
+      "ring": "5–10 km",
+      "sources": [
+        {
+          "url": "https://giaveno1.tecnocasa.it/giaveno/appartamenti-in-vendita-61300195",
+          "source": "giaveno1.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Giaveno",
+      "street": "Via sertorio",
+      "distance_km": 5.41,
+      "ring": "5–10 km",
+      "sources": [
+        {
+          "url": "https://giaveno1.tecnocasa.it/giaveno/ville-in-vendita-61200900",
+          "source": "giaveno1.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Giaveno",
+      "street": "Via villanova",
+      "distance_km": 5.41,
+      "ring": "5–10 km",
+      "sources": [
+        {
+          "url": "https://giaveno1.tecnorete.it/giaveno/rustici-cascine-case-in-vendita-60987469",
+          "source": "giaveno1.tecnorete.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Giaveno",
+      "street": "Via Vittorio Emanuele",
+      "distance_km": 5.41,
+      "ring": "5–10 km",
+      "sources": [
+        {
+          "url": "https://giaveno1.tecnorete.it/giaveno/appartamenti-in-vendita-61128268",
+          "source": "giaveno1.tecnorete.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Giaveno",
+      "street": "Via Vittorio Emanuele II",
+      "distance_km": 5.41,
+      "ring": "5–10 km",
+      "sources": [
+        {
+          "url": "https://giaveno1.tecnorete.it/giaveno/rustici-cascine-case-in-vendita-60873802",
+          "source": "giaveno1.tecnorete.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Rosta",
+      "street": "via fratel luigi bordino",
+      "distance_km": 5.46,
+      "ring": "5–10 km",
+      "sources": [
+        {
+          "url": "https://rosta1.tecnocasa.it/rosta/ville-in-vendita-60492210",
+          "source": "rosta1.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Villarbasse",
+      "street": "Strada Truc Carlevè",
+      "distance_km": 6.6,
+      "ring": "5–10 km",
+      "sources": [
+        {
+          "url": "https://rosta1.tecnocasa.it/villarbasse/ville-in-vendita-61137630",
+          "source": "rosta1.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Villarbasse",
+      "street": "Via Cesare Pavese",
+      "distance_km": 6.6,
+      "ring": "5–10 km",
+      "sources": [
+        {
+          "url": "https://rosta1.tecnocasa.it/villarbasse/ville-in-vendita-61273260",
+          "source": "rosta1.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Villarbasse",
+      "street": "Via S. Rocco",
+      "distance_km": 6.6,
+      "ring": "5–10 km",
+      "sources": [
+        {
+          "url": "https://rosta1.tecnocasa.it/villarbasse/ville-in-vendita-61269607",
+          "source": "rosta1.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Rubiana",
+      "street": "Borgata Balma",
+      "distance_km": 6.76,
+      "ring": "5–10 km",
+      "sources": [
+        {
+          "url": "https://almese1.tecnocasa.it/rubiana/appartamenti-in-vendita-61298948",
+          "source": "almese1.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Rubiana",
+      "street": "Borgata Bertassi",
+      "distance_km": 6.76,
+      "ring": "5–10 km",
+      "sources": [
+        {
+          "url": "https://almese1.tecnorete.it/rubiana/rustici-cascine-case-in-vendita-61236994",
+          "source": "almese1.tecnorete.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Rubiana",
+      "street": "Borgata gabaira",
+      "distance_km": 6.76,
+      "ring": "5–10 km",
+      "sources": [
+        {
+          "url": "https://almese1.tecnocasa.it/rubiana/rustici-cascine-case-in-vendita-61217700",
+          "source": "almese1.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Rubiana",
+      "street": "Borgata Gai",
+      "distance_km": 6.76,
+      "ring": "5–10 km",
+      "sources": [
+        {
+          "url": "https://almese1.tecnorete.it/rubiana/appartamenti-in-vendita-61277985",
+          "source": "almese1.tecnorete.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Rubiana",
+      "street": "Borgata Gerbido",
+      "distance_km": 6.76,
+      "ring": "5–10 km",
+      "sources": [
+        {
+          "url": "https://almese1.tecnocasa.it/rubiana/appartamenti-in-vendita-61284501",
+          "source": "almese1.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        },
+        {
+          "url": "https://almese1.tecnocasa.it/rubiana/appartamenti-in-vendita-61163311",
+          "source": "almese1.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Rubiana",
+      "street": "Borgata mantiera",
+      "distance_km": 6.76,
+      "ring": "5–10 km",
+      "sources": [
+        {
+          "url": "https://almese1.tecnorete.it/rubiana/rustici-cascine-case-in-vendita-61223355",
+          "source": "almese1.tecnorete.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Rubiana",
+      "street": "Borgata Palmero",
+      "distance_km": 6.76,
+      "ring": "5–10 km",
+      "sources": [
+        {
+          "url": "https://almese1.tecnocasa.it/rubiana/ville-in-vendita-61279978",
+          "source": "almese1.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Coazze",
+      "street": "Via Villargrande",
+      "distance_km": 8.4,
+      "ring": "5–10 km",
+      "sources": [
+        {
+          "url": "https://giaveno1.tecnorete.it/coazze/appartamenti-in-vendita-61183491",
+          "source": "giaveno1.tecnorete.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Rivoli",
+      "street": "Corso Francia",
+      "distance_km": 9.41,
+      "ring": "5–10 km",
+      "sources": [
+        {
+          "url": "https://rivoli1.tecnocasa.it/rivoli/appartamenti-in-vendita-61286963",
+          "source": "rivoli1.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        },
+        {
+          "url": "https://rivoli1.tecnocasa.it/rivoli/appartamenti-in-vendita-61295125",
+          "source": "rivoli1.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        },
+        {
+          "url": "https://rivoli1.tecnocasa.it/rivoli/appartamenti-in-vendita-61168905",
+          "source": "rivoli1.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        },
+        {
+          "url": "https://rivoli1.tecnocasa.it/rivoli/appartamenti-in-vendita-61266735",
+          "source": "rivoli1.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        },
+        {
+          "url": "https://rivoli1.tecnocasa.it/rivoli/appartamenti-in-vendita-61227076",
+          "source": "rivoli1.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Rivoli",
+      "street": "Corso J. F. Kennedy",
+      "distance_km": 9.41,
+      "ring": "5–10 km",
+      "sources": [
+        {
+          "url": "https://rivoli3.tecnorete.it/rivoli/ville-in-vendita-61205778",
+          "source": "rivoli3.tecnorete.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Rivoli",
+      "street": "Strada C. Borgeisa",
+      "distance_km": 9.41,
+      "ring": "5–10 km",
+      "sources": [
+        {
+          "url": "https://rivoli3.tecnorete.it/rivoli/appartamenti-in-vendita-61272147",
+          "source": "rivoli3.tecnorete.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Rivoli",
+      "street": "Strada Santa maria",
+      "distance_km": 9.41,
+      "ring": "5–10 km",
+      "sources": [
+        {
+          "url": "https://rivoli3.tecnorete.it/rivoli/rustici-cascine-case-in-vendita-61290783",
+          "source": "rivoli3.tecnorete.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Rivoli",
+      "street": "Via alpignano",
+      "distance_km": 9.41,
+      "ring": "5–10 km",
+      "sources": [
+        {
+          "url": "https://rivoli2.tecnocasa.it/rivoli/appartamenti-in-vendita-61304974",
+          "source": "rivoli2.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Rivoli",
+      "street": "Via Arno",
+      "distance_km": 9.41,
+      "ring": "5–10 km",
+      "sources": [
+        {
+          "url": "https://rivoli1.tecnocasa.it/rivoli/box-posti-auto-in-vendita-61267294",
+          "source": "rivoli1.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        },
+        {
+          "url": "https://rivoli1.tecnocasa.it/rivoli/appartamenti-in-vendita-61269583",
+          "source": "rivoli1.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Rivoli",
+      "street": "Via Avigliana",
+      "distance_km": 9.41,
+      "ring": "5–10 km",
+      "sources": [
+        {
+          "url": "https://rivoli3.tecnorete.it/rivoli/appartamenti-in-vendita-61137394",
+          "source": "rivoli3.tecnorete.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Rivoli",
+      "street": "Via capra",
+      "distance_km": 9.41,
+      "ring": "5–10 km",
+      "sources": [
+        {
+          "url": "https://rivoli2.tecnocasa.it/rivoli/rustici-cascine-case-in-vendita-61262716",
+          "source": "rivoli2.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Rivoli",
+      "street": "Via chiomonte",
+      "distance_km": 9.41,
+      "ring": "5–10 km",
+      "sources": [
+        {
+          "url": "https://rivoli2.tecnocasa.it/rivoli/appartamenti-in-vendita-61276505",
+          "source": "rivoli2.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Rivoli",
+      "street": "Via Chisone",
+      "distance_km": 9.41,
+      "ring": "5–10 km",
+      "sources": [
+        {
+          "url": "https://rivoli1.tecnocasa.it/rivoli/appartamenti-in-vendita-61269839",
+          "source": "rivoli1.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Rivoli",
+      "street": "Via Cuneo",
+      "distance_km": 9.41,
+      "ring": "5–10 km",
+      "sources": [
+        {
+          "url": "https://rivoli3.tecnorete.it/rivoli/ville-in-vendita-60980742",
+          "source": "rivoli3.tecnorete.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Rivoli",
+      "street": "Via G. Mazzini",
+      "distance_km": 9.41,
+      "ring": "5–10 km",
+      "sources": [
+        {
+          "url": "https://rivoli3.tecnorete.it/rivoli/ville-in-vendita-61054819",
+          "source": "rivoli3.tecnorete.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Rivoli",
+      "street": "Via Generale Chiaperotti",
+      "distance_km": 9.41,
+      "ring": "5–10 km",
+      "sources": [
+        {
+          "url": "https://rivoli3.tecnorete.it/rivoli/ville-in-vendita-61241687",
+          "source": "rivoli3.tecnorete.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Rivoli",
+      "street": "Via macario",
+      "distance_km": 9.41,
+      "ring": "5–10 km",
+      "sources": [
+        {
+          "url": "https://rivoli1.tecnocasa.it/rivoli/ville-in-vendita-61284289",
+          "source": "rivoli1.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Rivoli",
+      "street": "Via Manzoni",
+      "distance_km": 9.41,
+      "ring": "5–10 km",
+      "sources": [
+        {
+          "url": "https://rivoli2.tecnocasa.it/rivoli/box-posti-auto-in-vendita-61299249",
+          "source": "rivoli2.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        },
+        {
+          "url": "https://rivoli2.tecnocasa.it/rivoli/appartamenti-in-vendita-61195399",
+          "source": "rivoli2.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Rivoli",
+      "street": "Via mongioie",
+      "distance_km": 9.41,
+      "ring": "5–10 km",
+      "sources": [
+        {
+          "url": "https://rivoli2.tecnocasa.it/rivoli/appartamenti-in-vendita-61307263",
+          "source": "rivoli2.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Rivoli",
+      "street": "Via montegrappa",
+      "distance_km": 9.41,
+      "ring": "5–10 km",
+      "sources": [
+        {
+          "url": "https://rivoli3.tecnorete.it/rivoli/rustici-cascine-case-in-vendita-61296833",
+          "source": "rivoli3.tecnorete.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Rivoli",
+      "street": "Via Montenero",
+      "distance_km": 9.41,
+      "ring": "5–10 km",
+      "sources": [
+        {
+          "url": "https://rivoli3.tecnorete.it/rivoli/appartamenti-in-vendita-61275102",
+          "source": "rivoli3.tecnorete.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Rivoli",
+      "street": "Via pasubio",
+      "distance_km": 9.41,
+      "ring": "5–10 km",
+      "sources": [
+        {
+          "url": "https://rivoli2.tecnocasa.it/rivoli/appartamenti-in-vendita-61230543",
+          "source": "rivoli2.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Rivoli",
+      "street": "Via Pisa",
+      "distance_km": 9.41,
+      "ring": "5–10 km",
+      "sources": [
+        {
+          "url": "https://rivoli1.tecnocasa.it/rivoli/appartamenti-in-vendita-61215650",
+          "source": "rivoli1.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Rivoli",
+      "street": "Via pullino",
+      "distance_km": 9.41,
+      "ring": "5–10 km",
+      "sources": [
+        {
+          "url": "https://rivoli3.tecnorete.it/rivoli/appartamenti-in-vendita-61206590",
+          "source": "rivoli3.tecnorete.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Rivoli",
+      "street": "Via rivara",
+      "distance_km": 9.41,
+      "ring": "5–10 km",
+      "sources": [
+        {
+          "url": "https://rivoli1.tecnocasa.it/rivoli/appartamenti-in-vendita-61298211",
+          "source": "rivoli1.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Rivoli",
+      "street": "Via roma",
+      "distance_km": 9.41,
+      "ring": "5–10 km",
+      "sources": [
+        {
+          "url": "https://rivoli2.tecnocasa.it/rivoli/appartamenti-in-vendita-61274750",
+          "source": "rivoli2.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        },
+        {
+          "url": "https://rivoli2.tecnocasa.it/rivoli/rustici-cascine-case-in-vendita-61221691",
+          "source": "rivoli2.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Rivoli",
+      "street": "Via Ugo Foscolo",
+      "distance_km": 9.41,
+      "ring": "5–10 km",
+      "sources": [
+        {
+          "url": "https://rivoli3.tecnorete.it/rivoli/appartamenti-in-vendita-61252305",
+          "source": "rivoli3.tecnorete.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Rivoli",
+      "street": "Via vecco",
+      "distance_km": 9.41,
+      "ring": "5–10 km",
+      "sources": [
+        {
+          "url": "https://rivoli2.tecnocasa.it/rivoli/rustici-cascine-case-in-vendita-61112516",
+          "source": "rivoli2.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Rivoli",
+      "street": "Viale firenze",
+      "distance_km": 9.41,
+      "ring": "5–10 km",
+      "sources": [
+        {
+          "url": "https://rivoli1.tecnocasa.it/rivoli/appartamenti-in-vendita-61268365",
+          "source": "rivoli1.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Alpignano",
+      "street": "Corso torino",
+      "distance_km": 10.17,
+      "ring": "10–15 km",
+      "sources": [
+        {
+          "url": "https://alpignano1.tecnocasa.it/alpignano/appartamenti-in-vendita-61283538",
+          "source": "alpignano1.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Alpignano",
+      "street": "Via Fornace",
+      "distance_km": 10.17,
+      "ring": "10–15 km",
+      "sources": [
+        {
+          "url": "https://alpignano1.tecnocasa.it/alpignano/appartamenti-in-vendita-61305801",
+          "source": "alpignano1.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Alpignano",
+      "street": "Via I° Maggio",
+      "distance_km": 10.17,
+      "ring": "10–15 km",
+      "sources": [
+        {
+          "url": "https://alpignano1.tecnocasa.it/alpignano/appartamenti-in-vendita-61290417",
+          "source": "alpignano1.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Alpignano",
+      "street": "Via Perosa",
+      "distance_km": 10.17,
+      "ring": "10–15 km",
+      "sources": [
+        {
+          "url": "https://alpignano1.tecnocasa.it/alpignano/appartamenti-in-vendita-61302144",
+          "source": "alpignano1.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        },
+        {
+          "url": "https://alpignano1.tecnocasa.it/alpignano/appartamenti-in-vendita-61302137",
+          "source": "alpignano1.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        },
+        {
+          "url": "https://alpignano1.tecnocasa.it/alpignano/appartamenti-in-vendita-61302138",
+          "source": "alpignano1.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Alpignano",
+      "street": "Via Pianezza",
+      "distance_km": 10.17,
+      "ring": "10–15 km",
+      "sources": [
+        {
+          "url": "https://alpignano1.tecnocasa.it/alpignano/appartamenti-in-vendita-61303947",
+          "source": "alpignano1.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Alpignano",
+      "street": "Via Provana",
+      "distance_km": 10.17,
+      "ring": "10–15 km",
+      "sources": [
+        {
+          "url": "https://alpignano1.tecnocasa.it/alpignano/appartamenti-in-vendita-61307046",
+          "source": "alpignano1.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Alpignano",
+      "street": "Via roma",
+      "distance_km": 10.17,
+      "ring": "10–15 km",
+      "sources": [
+        {
+          "url": "https://alpignano1.tecnocasa.it/alpignano/rustici-cascine-case-in-vendita-61163298",
+          "source": "alpignano1.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Alpignano",
+      "street": "Via Valdellatorre",
+      "distance_km": 10.17,
+      "ring": "10–15 km",
+      "sources": [
+        {
+          "url": "https://alpignano1.tecnocasa.it/alpignano/appartamenti-in-vendita-61294262",
+          "source": "alpignano1.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        },
+        {
+          "url": "https://alpignano1.tecnocasa.it/alpignano/appartamenti-in-vendita-61287768",
+          "source": "alpignano1.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Alpignano",
+      "street": "Viale Kennedy",
+      "distance_km": 10.17,
+      "ring": "10–15 km",
+      "sources": [
+        {
+          "url": "https://alpignano1.tecnocasa.it/alpignano/appartamenti-in-vendita-61057456",
+          "source": "alpignano1.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Pianezza",
+      "street": "Via al borgo",
+      "distance_km": 11.8,
+      "ring": "10–15 km",
+      "sources": [
+        {
+          "url": "https://pianezza1.tecnocasa.it/pianezza/rustici-cascine-case-in-vendita-61240804",
+          "source": "pianezza1.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Pianezza",
+      "street": "Via benefica",
+      "distance_km": 11.8,
+      "ring": "10–15 km",
+      "sources": [
+        {
+          "url": "https://pianezza1.tecnocasa.it/pianezza/appartamenti-in-vendita-61256601",
+          "source": "pianezza1.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Pianezza",
+      "street": "Via Caduti per la Libertà",
+      "distance_km": 11.8,
+      "ring": "10–15 km",
+      "sources": [
+        {
+          "url": "https://pianezza1.tecnocasa.it/pianezza/appartamenti-in-vendita-61273267",
+          "source": "pianezza1.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        },
+        {
+          "url": "https://pianezza1.tecnocasa.it/pianezza/appartamenti-in-vendita-61238017",
+          "source": "pianezza1.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Pianezza",
+      "street": "Via cervino",
+      "distance_km": 11.8,
+      "ring": "10–15 km",
+      "sources": [
+        {
+          "url": "https://pianezza1.tecnocasa.it/pianezza/appartamenti-in-vendita-61200982",
+          "source": "pianezza1.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Pianezza",
+      "street": "Via claviere",
+      "distance_km": 11.8,
+      "ring": "10–15 km",
+      "sources": [
+        {
+          "url": "https://pianezza1.tecnocasa.it/pianezza/appartamenti-in-vendita-61248767",
+          "source": "pianezza1.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Pianezza",
+      "street": "Via Musinè",
+      "distance_km": 11.8,
+      "ring": "10–15 km",
+      "sources": [
+        {
+          "url": "https://pianezza1.tecnocasa.it/pianezza/appartamenti-in-vendita-61179104",
+          "source": "pianezza1.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Pianezza",
+      "street": "Via parucco",
+      "distance_km": 11.8,
+      "ring": "10–15 km",
+      "sources": [
+        {
+          "url": "https://pianezza1.tecnocasa.it/pianezza/appartamenti-in-vendita-61222561",
+          "source": "pianezza1.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Pianezza",
+      "street": "Via pavese",
+      "distance_km": 11.8,
+      "ring": "10–15 km",
+      "sources": [
+        {
+          "url": "https://pianezza1.tecnocasa.it/pianezza/appartamenti-in-vendita-61088981",
+          "source": "pianezza1.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Pianezza",
+      "street": "Via San Pancrazio",
+      "distance_km": 11.8,
+      "ring": "10–15 km",
+      "sources": [
+        {
+          "url": "https://pianezza1.tecnocasa.it/pianezza/appartamenti-in-vendita-61298963",
+          "source": "pianezza1.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        },
+        {
+          "url": "https://pianezza1.tecnocasa.it/pianezza/ville-in-vendita-61158723",
+          "source": "pianezza1.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Collegno",
+      "street": "Corso francia",
+      "distance_km": 13.67,
+      "ring": "10–15 km",
+      "sources": [
+        {
+          "url": "https://collegno1.tecnocasa.it/collegno/appartamenti-in-vendita-61264367",
+          "source": "collegno1.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        },
+        {
+          "url": "https://collegno2.tecnocasa.it/collegno/appartamenti-in-vendita-61300095",
+          "source": "collegno2.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Collegno",
+      "street": "Corso Palmiro Togliatti",
+      "distance_km": 13.67,
+      "ring": "10–15 km",
+      "sources": [
+        {
+          "url": "https://collegno3.tecnocasa.it/collegno/ville-in-vendita-61287698",
+          "source": "collegno3.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        },
+        {
+          "url": "https://collegno3.tecnocasa.it/collegno/appartamenti-in-vendita-61231341",
+          "source": "collegno3.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Collegno",
+      "street": "Via Alfredo Catalani",
+      "distance_km": 13.67,
+      "ring": "10–15 km",
+      "sources": [
+        {
+          "url": "https://collegno1.tecnocasa.it/collegno/ville-in-vendita-61247617",
+          "source": "collegno1.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Collegno",
+      "street": "Via Alpignano",
+      "distance_km": 13.67,
+      "ring": "10–15 km",
+      "sources": [
+        {
+          "url": "https://collegno2.tecnocasa.it/collegno/appartamenti-in-vendita-61296165",
+          "source": "collegno2.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Collegno",
+      "street": "Via Bardonecchia",
+      "distance_km": 13.67,
+      "ring": "10–15 km",
+      "sources": [
+        {
+          "url": "https://collegno3.tecnocasa.it/collegno/appartamenti-in-vendita-61264051",
+          "source": "collegno3.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Collegno",
+      "street": "Via bussoleno",
+      "distance_km": 13.67,
+      "ring": "10–15 km",
+      "sources": [
+        {
+          "url": "https://collegno3.tecnocasa.it/collegno/appartamenti-in-vendita-61283000",
+          "source": "collegno3.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        },
+        {
+          "url": "https://collegno3.tecnocasa.it/collegno/appartamenti-in-vendita-61252062",
+          "source": "collegno3.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        },
+        {
+          "url": "https://collegno3.tecnocasa.it/collegno/appartamenti-in-vendita-61297049",
+          "source": "collegno3.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Collegno",
+      "street": "Via C. Battisti",
+      "distance_km": 13.67,
+      "ring": "10–15 km",
+      "sources": [
+        {
+          "url": "https://collegno1.tecnocasa.it/collegno/box-posti-auto-in-vendita-61265691",
+          "source": "collegno1.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Collegno",
+      "street": "Via castagnevizza",
+      "distance_km": 13.67,
+      "ring": "10–15 km",
+      "sources": [
+        {
+          "url": "https://collegno2.tecnocasa.it/collegno/box-posti-auto-in-vendita-61275014",
+          "source": "collegno2.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Collegno",
+      "street": "Via cesare battisti",
+      "distance_km": 13.67,
+      "ring": "10–15 km",
+      "sources": [
+        {
+          "url": "https://collegno3.tecnocasa.it/collegno/appartamenti-in-vendita-61288171",
+          "source": "collegno3.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Collegno",
+      "street": "Via fabbrichetta",
+      "distance_km": 13.67,
+      "ring": "10–15 km",
+      "sources": [
+        {
+          "url": "https://collegno3.tecnocasa.it/collegno/appartamenti-in-vendita-61267744",
+          "source": "collegno3.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        },
+        {
+          "url": "https://collegno3.tecnocasa.it/collegno/appartamenti-in-vendita-61280813",
+          "source": "collegno3.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Collegno",
+      "street": "Via gaetano donizetti",
+      "distance_km": 13.67,
+      "ring": "10–15 km",
+      "sources": [
+        {
+          "url": "https://collegno1.tecnocasa.it/collegno/appartamenti-in-vendita-61278768",
+          "source": "collegno1.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Collegno",
+      "street": "Via giuseppe verdi",
+      "distance_km": 13.67,
+      "ring": "10–15 km",
+      "sources": [
+        {
+          "url": "https://collegno1.tecnocasa.it/collegno/appartamenti-in-vendita-61211585",
+          "source": "collegno1.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        },
+        {
+          "url": "https://collegno3.tecnocasa.it/collegno/appartamenti-in-vendita-61276985",
+          "source": "collegno3.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Collegno",
+      "street": "Via Latina",
+      "distance_km": 13.67,
+      "ring": "10–15 km",
+      "sources": [
+        {
+          "url": "https://collegno1.tecnocasa.it/collegno/box-posti-auto-in-vendita-61275562",
+          "source": "collegno1.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Collegno",
+      "street": "Via Leonardo Da Vinci",
+      "distance_km": 13.67,
+      "ring": "10–15 km",
+      "sources": [
+        {
+          "url": "https://collegno2.tecnocasa.it/collegno/box-posti-auto-in-vendita-61137758",
+          "source": "collegno2.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Collegno",
+      "street": "Via manzoni",
+      "distance_km": 13.67,
+      "ring": "10–15 km",
+      "sources": [
+        {
+          "url": "https://collegno2.tecnocasa.it/collegno/appartamenti-in-vendita-61302559",
+          "source": "collegno2.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Collegno",
+      "street": "Via Maria Bricca",
+      "distance_km": 13.67,
+      "ring": "10–15 km",
+      "sources": [
+        {
+          "url": "https://collegno2.tecnocasa.it/collegno/ville-in-vendita-61270939",
+          "source": "collegno2.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        },
+        {
+          "url": "https://collegno2.tecnocasa.it/collegno/ville-in-vendita-61270949",
+          "source": "collegno2.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        },
+        {
+          "url": "https://collegno2.tecnocasa.it/collegno/ville-in-vendita-61270947",
+          "source": "collegno2.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Collegno",
+      "street": "Via marsala",
+      "distance_km": 13.67,
+      "ring": "10–15 km",
+      "sources": [
+        {
+          "url": "https://collegno1.tecnocasa.it/collegno/appartamenti-in-vendita-61207821",
+          "source": "collegno1.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Collegno",
+      "street": "Via mompantero",
+      "distance_km": 13.67,
+      "ring": "10–15 km",
+      "sources": [
+        {
+          "url": "https://collegno3.tecnocasa.it/collegno/ville-in-vendita-61281692",
+          "source": "collegno3.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Collegno",
+      "street": "Via montessori",
+      "distance_km": 13.67,
+      "ring": "10–15 km",
+      "sources": [
+        {
+          "url": "https://collegno2.tecnocasa.it/collegno/appartamenti-in-vendita-61305553",
+          "source": "collegno2.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Collegno",
+      "street": "Via sestriere",
+      "distance_km": 13.67,
+      "ring": "10–15 km",
+      "sources": [
+        {
+          "url": "https://collegno3.tecnocasa.it/collegno/appartamenti-in-vendita-61201521",
+          "source": "collegno3.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Collegno",
+      "street": "Via Trieste",
+      "distance_km": 13.67,
+      "ring": "10–15 km",
+      "sources": [
+        {
+          "url": "https://collegno1.tecnocasa.it/collegno/appartamenti-in-vendita-61287926",
+          "source": "collegno1.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Collegno",
+      "street": "Via Venaria",
+      "distance_km": 13.67,
+      "ring": "10–15 km",
+      "sources": [
+        {
+          "url": "https://collegno2.tecnocasa.it/collegno/box-posti-auto-in-vendita-61296078",
+          "source": "collegno2.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    },
+    {
+      "town": "Collegno",
+      "street": "Via XX Settembre",
+      "distance_km": 13.67,
+      "ring": "10–15 km",
+      "sources": [
+        {
+          "url": "https://collegno1.tecnocasa.it/collegno/appartamenti-in-vendita-61212555",
+          "source": "collegno1.tecnocasa.it",
+          "observed": "2026-12-02T10:29:57.753893+01:00",
+          "status": "pubblicato nella pagina consultata",
+          "evidence": "Indirizzo dichiarato nella scheda della pagina vendita"
+        }
+      ]
+    }
+  ]
 }
