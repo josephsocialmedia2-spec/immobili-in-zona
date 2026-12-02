@@ -3,9 +3,9 @@
   "center": "Avigliana",
   "radius_km": 20,
   "distance_method": "Distanza in linea d'aria fra centri comunali; non distanza del singolo immobile.",
-  "generated_at": "2026-12-02",
-  "last_attempt": "2026-12-02",
-  "status": "rilevazione iniziale da indice pubblico; disponibilità da ricontrollare",
+  "generated_at": null,
+  "last_attempt": null,
+  "status": "Prima rilevazione automatica da eseguire",
   "territory": [
     {
       "town": "Avigliana",
@@ -249,141 +249,5 @@
     }
   ],
   "checks": [],
-  "rows": [
-    {
-      "town": "Avigliana",
-      "street": "Via A. Bonaudo 9",
-      "distance_km": 0,
-      "ring": "0–5 km",
-      "sources": [
-        {
-          "url": "https://www.immobiliare.it/annunci/134727181/",
-          "source": "www.immobiliare.it",
-          "observed": "2026-12-02",
-          "status": "Rilevazione iniziale, verificare disponibilità",
-          "evidence": "Titolo indicizzato; disponibilità non confermata"
-        }
-      ]
-    },
-    {
-      "town": "Avigliana",
-      "street": "Via Aldo Moro 14",
-      "distance_km": 0,
-      "ring": "0–5 km",
-      "sources": [
-        {
-          "url": "https://www.immobiliare.it/annunci/126423911/",
-          "source": "www.immobiliare.it",
-          "observed": "2026-12-02",
-          "status": "Rilevazione iniziale, verificare disponibilità",
-          "evidence": "Titolo e indirizzo pubblicati; copia pagina non in tempo reale"
-        }
-      ]
-    },
-    {
-      "town": "Avigliana",
-      "street": "Via dei Testa 21",
-      "distance_km": 0,
-      "ring": "0–5 km",
-      "sources": [
-        {
-          "url": "https://www.immobiliare.it/annunci/134432613/",
-          "source": "www.immobiliare.it",
-          "observed": "2026-12-02",
-          "status": "Rilevazione iniziale, verificare disponibilità",
-          "evidence": "Titolo indicizzato; disponibilità non confermata"
-        }
-      ]
-    },
-    {
-      "town": "Avigliana",
-      "street": "Via Don Balbiano 11",
-      "distance_km": 0,
-      "ring": "0–5 km",
-      "sources": [
-        {
-          "url": "https://www.immobiliare.it/annunci/124762035/",
-          "source": "www.immobiliare.it",
-          "observed": "2026-12-02",
-          "status": "Rilevazione iniziale, verificare disponibilità",
-          "evidence": "Titolo e indirizzo pubblicati; copia pagina non in tempo reale"
-        }
-      ]
-    },
-    {
-      "town": "Avigliana",
-      "street": "Via Generale C. Alberto dalla Chiesa",
-      "distance_km": 0,
-      "ring": "0–5 km",
-      "sources": [
-        {
-          "url": "https://avigliana1.tecnocasa.it/avigliana/appartamenti-in-vendita-61215019",
-          "source": "avigliana1.tecnocasa.it",
-          "observed": "2026-12-02",
-          "status": "Rilevazione iniziale, verificare disponibilità",
-          "evidence": "Via riportata nella pagina pubblica di vendita; civico non dichiarato"
-        }
-      ]
-    },
-    {
-      "town": "Avigliana",
-      "street": "Via Giovanni e Francesca Falcone 35",
-      "distance_km": 0,
-      "ring": "0–5 km",
-      "sources": [
-        {
-          "url": "https://www.immobiliare.it/annunci/123640037/",
-          "source": "www.immobiliare.it",
-          "observed": "2026-12-02",
-          "status": "Rilevazione iniziale, verificare disponibilità",
-          "evidence": "Titolo e indirizzo pubblicati; copia pagina non in tempo reale"
-        }
-      ]
-    },
-    {
-      "town": "Avigliana",
-      "street": "Via Monte Pirchiriano",
-      "distance_km": 0,
-      "ring": "0–5 km",
-      "sources": [
-        {
-          "url": "https://avigliana1.tecnocasa.it/avigliana/ville-in-vendita-61248062",
-          "source": "avigliana1.tecnocasa.it",
-          "observed": "2026-12-02",
-          "status": "Rilevazione iniziale, verificare disponibilità",
-          "evidence": "Via riportata nella pagina pubblica di vendita; civico non dichiarato"
-        }
-      ]
-    },
-    {
-      "town": "Avigliana",
-      "street": "Via Paolo Borsellino 32",
-      "distance_km": 0,
-      "ring": "0–5 km",
-      "sources": [
-        {
-          "url": "https://avigliana1.tecnorete.it/avigliana/appartamenti-in-vendita-61212204",
-          "source": "avigliana1.tecnorete.it",
-          "observed": "2026-12-02",
-          "status": "Rilevazione iniziale, verificare disponibilità",
-          "evidence": "Via e civico riportati nella pagina pubblica di vendita"
-        }
-      ]
-    },
-    {
-      "town": "Avigliana",
-      "street": "Via Umberto I 2",
-      "distance_km": 0,
-      "ring": "0–5 km",
-      "sources": [
-        {
-          "url": "https://www.casa.it/immobili/55342763/",
-          "source": "www.casa.it",
-          "observed": "2026-12-02",
-          "status": "Rilevazione iniziale, verificare disponibilità",
-          "evidence": "Titolo indicizzato; disponibilità non confermata"
-        }
-      ]
-    }
-  ]
+  "rows": []
 }
