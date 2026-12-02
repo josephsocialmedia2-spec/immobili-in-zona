@@ -16,7 +16,8 @@ NOW=dt.datetime.now(ZoneInfo("Europe/Rome"))
 RADIUS=20
 DEADLINE=time.monotonic()+360
 HOSTS={"www.immobiliare.it","immobiliare.it","www.casa.it","casa.it","avigliana1.tecnocasa.it","avigliana1.tecnorete.it"}
-AGENCY_HOSTS={"avigliana1.tecnocasa.it","avigliana1.tecnorete.it"}
+AGENCY_HOSTS=("avigliana1.tecnocasa.it","avigliana1.tecnorete.it","almese1.tecnocasa.it","almese1.tecnorete.it","rosta1.tecnocasa.it","giaveno1.tecnocasa.it","giaveno1.tecnorete.it","rivoli1.tecnocasa.it","rivoli2.tecnocasa.it","rivoli3.tecnorete.it","alpignano1.tecnocasa.it","pianezza1.tecnocasa.it","collegno1.tecnocasa.it","collegno2.tecnocasa.it","collegno3.tecnocasa.it")
+HOSTS.update(AGENCY_HOSTS)
 PAT=re.compile(r"\b(?:via|viale|corso|piazza|piazzale|strada|vicolo|largo|borgata|frazione|localit[aà])\s+[^\n,;|<>]{2,90}",re.I)
 SALE=re.compile(r"\b(?:vendita|vendesi|appartamento|bilocale|trilocale|quadrilocale|villa|casa|rustico|attico|terreno|locale|box|monolocale|palazzo)\b",re.I)
 BAD=re.compile(r"\b(?:affitto|locazione|affittasi|indirizzo (?:riservato|non disponibile|indicativo)|posizione indicativa|asta|venduto|non disponibile)\b",re.I)
@@ -162,13 +163,14 @@ def main():
     except Exception:pass
     policy={"www.immobiliare.it":allowed("www.immobiliare.it")}
     found=[];checks=[]
-    for host in sorted(AGENCY_HOSTS):
+    for host in AGENCY_HOSTS:
+        if time.monotonic()>DEADLINE:break
         name,state,rows=discover_agency(host,t);checks.append({"source":name,"status":state});found.extend(rows)
     # Concentric order, bounded small batches, no retry around a refusal.
     for town,d in t.items():
         if time.monotonic()>DEADLINE:break
         name,state,rows=discover(town,d,policy);checks.append({"town":name,"status":state});found.extend(rows)
-        if state.startswith("robots") or state=="accesso limitato":break
+        if state.startswith("robots") or state=="accesso limitato" or "HTTP Error 403" in state or "HTTP Error 429" in state:break
         time.sleep(1.5)
     result=assemble(found,t)
     if result:write(result,"aggiornamento parziale" if len([x for x in checks if x.get("town")])<len(t) or any(x["status"]!="ok" for x in checks) else "aggiornato",t,checks)
