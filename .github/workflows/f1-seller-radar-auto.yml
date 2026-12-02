@@ -1,57 +1,53 @@
 name: F1 Seller Radar AUTO
-
 on:
   workflow_dispatch:
   schedule:
-    - cron: "15 22,23 * * *"
-
+    - cron: '0 1 * * *'
+      timezone: Europe/Rome
 permissions:
   contents: write
-
+  pages: write
+  id-token: write
+concurrency:
+  group: seller-radar-delivery
+  cancel-in-progress: false
 jobs:
   radar:
     runs-on: ubuntu-latest
-    timeout-minutes: 35
+    timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
-          python-version: "3.12"
-
-      - name: Build operational territory 20 km
-        run: python seller_radar_auto/build_operational_territory.py
-
-      - name: Build discovery matrix including localities
-        run: python seller_radar_auto/build_discovery_matrix.py
-
-      - name: Persist territory cache
+          python-version: '3.12'
+      - name: Discover published addresses with bounded execution
+        run: python seller_radar_auto/delivery_radar.py
+      - name: Validate delivery index
+        run: python seller_radar_auto/tests/test_delivery.py
+      - name: Commit only public street index
         run: |
-          git config user.name "actions"
-          git config user.email "actions@users.noreply.github.com"
-          git add seller_radar_auto/data/municipalities_operational.csv seller_radar_auto/data/municipality_geocodes.json seller_radar_auto/data/discovery_matrix.json
-          git diff --cached --quiet || git commit -m "territorio: cache perimetro 20 km"
-          git push
-
-      - name: Discover agency inventories first
-        run: python seller_radar_auto/agency_inventory_discovery.py
-
-      - name: Discover portals private and social
-        run: python seller_radar_auto/radar_discovery.py
-
-      - name: Canonical dedupe preserving raw master
-        run: python seller_radar_auto/deduplicate_master.py
-
-      - name: Prepare acquisition route
-        run: python seller_radar_auto/prepare_acquisition_route.py
-
-      - name: Validate master preservation
-        run: python seller_radar_auto/validate_giro_acquisizione.py
-
-      - name: Commit generated data
-        run: |
-          git config user.name "actions"
-          git config user.email "actions@users.noreply.github.com"
-          git add seller_radar_auto/data
-          git diff --cached --quiet || git commit -m "seller radar: refresh automatico"
-          git pull --rebase origin main
-          git push
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add seller_radar_auto/data/delivery_route.json seller_radar_auto/data/delivery_route.csv
+          if ! git diff --cached --quiet; then
+            git commit -m "Seller Radar: nightly street index from Avigliana"
+            git pull --rebase origin main
+            git push
+          fi
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+  deploy:
+    needs: radar
+    runs-on: ubuntu-latest
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy updated street index
+        id: deployment
+        uses: actions/deploy-pages@v4
