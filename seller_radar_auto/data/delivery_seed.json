@@ -1,0 +1,83 @@
+[
+  {
+    "town": "Avigliana",
+    "street": "Via Don Balbiano 11",
+    "url": "https://www.immobiliare.it/annunci/124762035/",
+    "source": "www.immobiliare.it",
+    "status": "Rilevazione iniziale, verificare disponibilità",
+    "observed": "2026-12-02",
+    "evidence": "Titolo e indirizzo pubblicati; copia pagina non in tempo reale"
+  },
+  {
+    "town": "Avigliana",
+    "street": "Via Aldo Moro 14",
+    "url": "https://www.immobiliare.it/annunci/126423911/",
+    "source": "www.immobiliare.it",
+    "status": "Rilevazione iniziale, verificare disponibilità",
+    "observed": "2026-12-02",
+    "evidence": "Titolo e indirizzo pubblicati; copia pagina non in tempo reale"
+  },
+  {
+    "town": "Avigliana",
+    "street": "Via Giovanni e Francesca Falcone 35",
+    "url": "https://www.immobiliare.it/annunci/123640037/",
+    "source": "www.immobiliare.it",
+    "status": "Rilevazione iniziale, verificare disponibilità",
+    "observed": "2026-12-02",
+    "evidence": "Titolo e indirizzo pubblicati; copia pagina non in tempo reale"
+  },
+  {
+    "town": "Avigliana",
+    "street": "Via A. Bonaudo 9",
+    "url": "https://www.immobiliare.it/annunci/134727181/",
+    "source": "www.immobiliare.it",
+    "status": "Rilevazione iniziale, verificare disponibilità",
+    "observed": "2026-12-02",
+    "evidence": "Titolo indicizzato; disponibilità non confermata"
+  },
+  {
+    "town": "Avigliana",
+    "street": "Via dei Testa 21",
+    "url": "https://www.immobiliare.it/annunci/134432613/",
+    "source": "www.immobiliare.it",
+    "status": "Rilevazione iniziale, verificare disponibilità",
+    "observed": "2026-12-02",
+    "evidence": "Titolo indicizzato; disponibilità non confermata"
+  },
+  {
+    "town": "Avigliana",
+    "street": "Via Umberto I 2",
+    "url": "https://www.casa.it/immobili/55342763/",
+    "source": "www.casa.it",
+    "status": "Rilevazione iniziale, verificare disponibilità",
+    "observed": "2026-12-02",
+    "evidence": "Titolo indicizzato; disponibilità non confermata"
+  },
+  {
+    "town": "Avigliana",
+    "street": "Via Monte Pirchiriano",
+    "url": "https://avigliana1.tecnocasa.it/avigliana/ville-in-vendita-61248062",
+    "source": "avigliana1.tecnocasa.it",
+    "status": "Rilevazione iniziale, verificare disponibilità",
+    "observed": "2026-12-02",
+    "evidence": "Via riportata nella pagina pubblica di vendita; civico non dichiarato"
+  },
+  {
+    "town": "Avigliana",
+    "street": "Via Generale C. Alberto dalla Chiesa",
+    "url": "https://avigliana1.tecnocasa.it/avigliana/appartamenti-in-vendita-61215019",
+    "source": "avigliana1.tecnocasa.it",
+    "status": "Rilevazione iniziale, verificare disponibilità",
+    "observed": "2026-12-02",
+    "evidence": "Via riportata nella pagina pubblica di vendita; civico non dichiarato"
+  },
+  {
+    "town": "Avigliana",
+    "street": "Via Paolo Borsellino 32",
+    "url": "https://avigliana1.tecnorete.it/avigliana/appartamenti-in-vendita-61212204",
+    "source": "avigliana1.tecnorete.it",
+    "status": "Rilevazione iniziale, verificare disponibilità",
+    "observed": "2026-12-02",
+    "evidence": "Via e civico riportati nella pagina pubblica di vendita"
+  }
+]
