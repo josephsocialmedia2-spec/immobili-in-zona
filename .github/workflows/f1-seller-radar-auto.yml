@@ -1,9 +1,14 @@
-name: F1 Seller Radar AUTO
+name: F1 Seller Radar AUTO - consegna Avigliana
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'seller_radar_auto/delivery_radar.py'
+      - '.github/workflows/f1-seller-radar-auto.yml'
   schedule:
-    - cron: '0 1 * * *'
-      timezone: Europe/Rome
+    - cron: '0 0 * * *'
+    - cron: '0 23 * * *'
 permissions:
   contents: write
   pages: write
@@ -15,39 +20,69 @@ jobs:
   radar:
     runs-on: ubuntu-latest
     timeout-minutes: 12
+    outputs:
+      updated: ${{ steps.gate.outputs.run }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Discover published addresses with bounded execution
+      - name: Gate 01:00 Europe/Rome (including DST)
+        id: gate
+        env:
+          EVENT: ${{ github.event_name }}
+          SCHEDULE: ${{ github.event.schedule }}
+        run: |
+          python - <<'PY'
+          from datetime import datetime, timezone
+          from zoneinfo import ZoneInfo
+          import os
+          rome=ZoneInfo('Europe/Rome')
+          local=datetime.now(rome).replace(hour=1,minute=0,second=0,microsecond=0)
+          expected=f"0 {local.astimezone(timezone.utc).hour} * * *"
+          run=os.environ['EVENT']!='schedule' or os.environ['SCHEDULE']==expected
+          with open(os.environ['GITHUB_OUTPUT'],'a') as f: f.write('run='+str(run).lower()+'\n')
+          PY
+      - name: Search published streets within time budget
+        if: steps.gate.outputs.run == 'true'
         run: python seller_radar_auto/delivery_radar.py
-      - name: Validate delivery index
-        run: python seller_radar_auto/tests/test_delivery.py
-      - name: Commit only public street index
+      - name: Validate delivery snapshot
+        if: steps.gate.outputs.run == 'true'
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          p=json.loads(Path('seller_radar_auto/data/delivery_route.json').read_text())
+          assert p['center']=='Avigliana' and p['radius_km']==20
+          rows=p['rows']
+          assert all(r['street'] and 0<=r['distance_km']<=20 and r['sources'] for r in rows)
+          assert rows==sorted(rows,key=lambda r:r['distance_km'])
+          print('Consegne:',len(rows),p['status'])
+          PY
+      - name: Save actual results without committing contact data
+        if: steps.gate.outputs.run == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add seller_radar_auto/data/delivery_route.json seller_radar_auto/data/delivery_route.csv
           if ! git diff --cached --quiet; then
-            git commit -m "Seller Radar: nightly street index from Avigliana"
+            git commit -m "Seller Radar: aggiornamento vie di consegna"
             git pull --rebase origin main
             git push
           fi
       - uses: actions/configure-pages@v5
+        if: steps.gate.outputs.run == 'true'
       - uses: actions/upload-pages-artifact@v3
+        if: steps.gate.outputs.run == 'true'
         with:
           path: .
   deploy:
     needs: radar
+    if: needs.radar.outputs.updated == 'true'
     runs-on: ubuntu-latest
-    concurrency:
-      group: pages
-      cancel-in-progress: false
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - name: Deploy updated street index
+      - uses: actions/deploy-pages@v4
         id: deployment
-        uses: actions/deploy-pages@v4
