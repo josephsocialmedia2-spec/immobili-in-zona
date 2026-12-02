@@ -152,12 +152,7 @@ def write(rows,status,territory,checks,generated=None):
     print(json.dumps({"status":status,"streets":len(rows),"municipalities":len(territory),"checks":len(checks)},ensure_ascii=False))
 
 def main():
-    import sys
     t=territory()
-    if "--seed" in sys.argv:
-        rows=json.loads((DATA/"delivery_seed.json").read_text())
-        write(assemble(rows,t),"rilevazione iniziale da indice pubblico; disponibilità da ricontrollare",t,[])
-        return
     old=None
     try:old=json.loads((DATA/"delivery_route.json").read_text())
     except Exception:pass
@@ -175,6 +170,6 @@ def main():
     result=assemble(found,t)
     if result:write(result,"aggiornamento parziale" if len([x for x in checks if x.get("town")])<len(t) or any(x["status"]!="ok" for x in checks) else "aggiornato",t,checks)
     elif old and old.get("rows"):
-        write(old["rows"],"nessun risultato nuovo verificabile; ultima rilevazione conservata, non attuale",t,checks,old.get("generated_at"))
+        write([],"nessun indirizzo nuovamente verificato; archivio precedente non utilizzabile per la consegna",t,checks)
     else:write([],"nessun indirizzo pubblicato verificabile",t,checks)
 if __name__=="__main__":main()
