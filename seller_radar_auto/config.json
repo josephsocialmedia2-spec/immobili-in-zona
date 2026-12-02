@@ -1,15 +1,15 @@
 {
   "center": {
-    "name": "Sant'Ambrogio di Torino",
+    "name": "Avigliana",
     "radius_km": 20
   },
   "operator_count": 10,
   "preserve_master": true,
   "localities_enabled": true,
   "discovery": {
-    "max_queries_per_run": 700,
+    "max_queries_per_run": 40,
     "max_results_per_query": 20,
-    "request_delay_seconds": 0.35,
+    "request_delay_seconds": 1.5,
     "query_modes": [
       "AGENCIES",
       "PORTALS",
@@ -28,5 +28,17 @@
       "bakeca.it",
       "facebook.com"
     ]
+  },
+  "delivery": {
+    "rings_km": [
+      5,
+      10,
+      15,
+      20
+    ],
+    "time_zone": "Europe/Rome",
+    "hour": 1,
+    "require_public_street": true,
+    "municipality_distance": true
   }
 }
