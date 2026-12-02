@@ -15,7 +15,8 @@ CENTER="Avigliana"
 NOW=dt.datetime.now(ZoneInfo("Europe/Rome"))
 RADIUS=20
 DEADLINE=time.monotonic()+360
-HOSTS={"www.immobiliare.it","immobiliare.it","www.casa.it","casa.it"}
+HOSTS={"www.immobiliare.it","immobiliare.it","www.casa.it","casa.it","avigliana1.tecnocasa.it","avigliana1.tecnorete.it"}
+AGENCY_HOSTS={"avigliana1.tecnocasa.it","avigliana1.tecnorete.it"}
 PAT=re.compile(r"\b(?:via|viale|corso|piazza|piazzale|strada|vicolo|largo|borgata|frazione|localit[aà])\s+[^\n,;|<>]{2,90}",re.I)
 SALE=re.compile(r"\b(?:vendita|vendesi|appartamento|bilocale|trilocale|quadrilocale|villa|casa|rustico|attico|terreno|locale|box|monolocale|palazzo)\b",re.I)
 BAD=re.compile(r"\b(?:affitto|locazione|affittasi|indirizzo (?:riservato|non disponibile|indicativo)|posizione indicativa|asta|venduto|non disponibile)\b",re.I)
@@ -41,6 +42,9 @@ def territory():
 def listing_url(url):
     p=u.urlsplit(url)
     if p.scheme!="https" or p.hostname not in HOSTS or p.username or p.password:return ""
+    if p.hostname in AGENCY_HOSTS:
+        if not re.fullmatch(r"/[a-z0-9-]+/[a-z0-9-]+-in-vendita-\d+/?",p.path):return ""
+        return u.urlunsplit(("https",p.netloc,p.path.rstrip("/"),"",""))
     if not re.fullmatch(r"/(?:annunci|immobili)/\d+/?",p.path):return ""
     return u.urlunsplit(("https",p.netloc,p.path.rstrip("/")+"/","",""))
 
@@ -104,6 +108,26 @@ def discover(town,distance,policies):
         return town,"ok" if found else "nessuna via esplicita estraibile",list(found.values())
     except Exception as e:return town,"fonte non accessibile: "+str(e)[:100],[]
 
+def discover_agency(host,t):
+    url="https://"+host+"/immobili-in-vendita"
+    policy=allowed(host)
+    if not policy or not policy.can_fetch(UA,url):return host,"robots/non disponibile",[]
+    try:
+        page=get(url)
+        if re.search(r"captcha|access denied|verify you are human",page[:4000],re.I):return host,"accesso limitato",[]
+        parser=Links();parser.feed(page);found={}
+        for href,labels in parser.items:
+            dest=listing_url(u.urljoin(url,href))
+            if not dest or not any("in vendita" in norm(s) for s in labels):continue
+            for label in labels:
+                for town,distance in t.items():
+                    m=re.match(re.escape(town)+r",\s*(.+)$",label,re.I)
+                    if not m:continue
+                    addr=clean(re.split(r"\s+-\s+",m.group(1),maxsplit=1)[0])
+                    if not PAT.fullmatch(addr) or BAD.search(addr) or re.search(r"\b(?:mq|m²|locali|bagni|euro|agenzia)\b",addr,re.I):continue
+                    found[dest]={"town":town,"street":addr,"url":dest,"source":host,"evidence":"Indirizzo dichiarato nella scheda della pagina vendita","observed":NOW.isoformat(),"status":"pubblicato nella pagina consultata","distance_km":distance}
+        return host,"ok" if found else "nessuna via esplicita estraibile",list(found.values())
+    except Exception as e:return host,"fonte non accessibile: "+str(e)[:100],[]
 def ring(d):return "0–5 km" if d<=5 else "5–10 km" if d<=10 else "10–15 km" if d<=15 else "15–20 km"
 
 def assemble(rows,territory):
@@ -138,6 +162,8 @@ def main():
     except Exception:pass
     policy={"www.immobiliare.it":allowed("www.immobiliare.it")}
     found=[];checks=[]
+    for host in sorted(AGENCY_HOSTS):
+        name,state,rows=discover_agency(host,t);checks.append({"source":name,"status":state});found.extend(rows)
     # Concentric order, bounded small batches, no retry around a refusal.
     for town,d in t.items():
         if time.monotonic()>DEADLINE:break
@@ -145,7 +171,7 @@ def main():
         if state.startswith("robots") or state=="accesso limitato":break
         time.sleep(1.5)
     result=assemble(found,t)
-    if result:write(result,"aggiornamento parziale" if len(checks)<len(t) or any(x["status"]!="ok" for x in checks) else "aggiornato",t,checks)
+    if result:write(result,"aggiornamento parziale" if len([x for x in checks if x.get("town")])<len(t) or any(x["status"]!="ok" for x in checks) else "aggiornato",t,checks)
     elif old and old.get("rows"):
         write(old["rows"],"nessun risultato nuovo verificabile; ultima rilevazione conservata, non attuale",t,checks,old.get("generated_at"))
     else:write([],"nessun indirizzo pubblicato verificabile",t,checks)
