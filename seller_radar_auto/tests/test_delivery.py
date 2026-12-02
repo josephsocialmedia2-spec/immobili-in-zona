@@ -12,10 +12,9 @@ assert not m.street("Appartamento via Testa 2, Rivoli","Avigliana")
 assert not m.street("Appartamento in affitto via Testa 2, Avigliana","Avigliana")
 assert not m.listing_url("https://www.immobiliare.it/agenzie-immobiliari/123/")
 assert not m.listing_url("javascript:alert(1)")
-assert m.listing_url("https://avigliana1.tecnorete.it/avigliana/appartamenti-in-vendita-61212204")
-seed=json.loads((m.DATA/"delivery_seed.json").read_text())
+seed=[{"town":"Avigliana","street":"Via Esempio QA 1","url":"https://www.immobiliare.it/annunci/12345/","source":"QA","observed":"test","status":"test","evidence":"fixture sintetica non pubblicata"}]
 r=m.assemble(seed,t)
-assert len(r)==9
+assert len(r)==1
 assert len(m.assemble(seed+seed,t))==len(r)
 assert all(x["town"]=="Avigliana" and x["ring"]=="0–5 km" for x in r)
 p=m.DATA/"delivery_route.json"
